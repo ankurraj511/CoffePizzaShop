@@ -1,4 +1,4 @@
-package Decorator.PizzaDecorator;
+package Decorator.CoffeeDecorator;
 
 import Decorator.AddOnDecorator;
 import Menu.MenuItems;
@@ -11,7 +11,7 @@ public class WhippedCream extends AddOnDecorator {
 
     @Override
     public String getDescriptions() {
-        return super.getDescriptions() + "WhippedCream";
+        return super.getDescriptions() + " WhippedCream";
     }
 
     @Override
